@@ -4,6 +4,10 @@
 
 **A market town where every merchant keeps a real till, and the stall you save stays saved.**
 
+> **Status: no longer maintained.** VIVOLITH was built for the NEAR Hackathon 2026 (Games track) and is kept as a
+> public demo and portfolio piece. The code is not updated, and the live game and NEAR testnet accounts may stop
+> working at any time.
+
 ![The NEAR Spire over Protocol Plaza, VIVOLITH](docs/media/hero-near-spire.jpg)
 
 **[Play at vivolith.world](https://vivolith.world)** &nbsp;·&nbsp; **[Judge's ledger](https://vivolith.world/ledger)** &nbsp;·&nbsp;
